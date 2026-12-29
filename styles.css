@@ -257,6 +257,12 @@ nav a.active {
   padding: 18px 30px;
 }
 
+.contact-actions {
+  display: grid;
+  gap: 12px;
+  min-width: 180px;
+}
+
 .section-grid {
   display: grid;
   grid-template-columns: 1.3fr 0.9fr;
@@ -376,6 +382,10 @@ nav a.active {
   .contact-panel,
   .project-card {
     grid-template-columns: 1fr;
+  }
+
+  .contact-actions {
+    width: 100%;
   }
 
   .hero h1,
