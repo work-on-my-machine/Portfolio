@@ -362,6 +362,38 @@ nav a.active {
   font-weight: 600;
 }
 
+.project-card .github-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-soft);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card .github-button:hover {
+  transform: translateY(-1px);
+  border-color: var(--text);
+  box-shadow: var(--button-shadow);
+}
+
+.project-card .github-button svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+}
+
+.project-card .github-button span {
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
 .contact-panel {
   display: grid;
   grid-template-columns: 1.4fr auto;
